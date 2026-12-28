@@ -1,0 +1,35 @@
+2026-12-28T19:27:45.437763+00:00 cf77afc85bc6 sshd[67]: Server listening on 127.0.0.1 port 2222.
+2026-12-28T19:27:46.569700+00:00 cf77afc85bc6 sshd[72]: Connection closed by authenticating user anna 127.0.0.10 port 52389 [preauth]
+2026-12-28T19:27:46.705371+00:00 cf77afc85bc6 sshd[76]: Connection closed by authenticating user nikos 127.0.0.11 port 57321 [preauth]
+2026-12-28T19:27:46.849481+00:00 cf77afc85bc6 sshd[80]: Connection closed by authenticating user nikos 127.0.0.11 port 58543 [preauth]
+2026-12-28T19:27:46.989898+00:00 cf77afc85bc6 sshd[84]: Connection closed by authenticating user admin 127.0.0.66 port 47811 [preauth]
+2026-12-28T19:27:47.129565+00:00 cf77afc85bc6 sshd[88]: Connection closed by authenticating user admin 127.0.0.66 port 53091 [preauth]
+2026-12-28T19:27:47.265952+00:00 cf77afc85bc6 sshd[92]: Connection closed by authenticating user admin 127.0.0.66 port 58397 [preauth]
+2026-12-28T19:27:47.401907+00:00 cf77afc85bc6 sshd[96]: Connection closed by authenticating user admin 127.0.0.66 port 53599 [preauth]
+2026-12-28T19:27:47.541667+00:00 cf77afc85bc6 sshd[100]: Connection closed by authenticating user admin 127.0.0.66 port 52223 [preauth]
+2026-12-28T19:27:47.681528+00:00 cf77afc85bc6 sshd[104]: Connection closed by authenticating user admin 127.0.0.66 port 39209 [preauth]
+2026-12-28T19:27:47.813720+00:00 cf77afc85bc6 sshd[108]: Connection closed by authenticating user admin 127.0.0.66 port 58723 [preauth]
+2026-12-28T19:27:47.949586+00:00 cf77afc85bc6 sshd[112]: Connection closed by authenticating user admin 127.0.0.66 port 50499 [preauth]
+2026-12-28T19:27:48.089788+00:00 cf77afc85bc6 sshd[116]: Connection closed by authenticating user admin 127.0.0.66 port 54379 [preauth]
+2026-12-28T19:27:48.230005+00:00 cf77afc85bc6 sshd[120]: Connection closed by authenticating user root 127.0.0.77 port 46173 [preauth]
+2026-12-28T19:27:48.368535+00:00 cf77afc85bc6 sshd[124]: Invalid user test from 127.0.0.77 port 43521
+2026-12-28T19:27:48.370320+00:00 cf77afc85bc6 sshd[124]: Connection closed by invalid user test 127.0.0.77 port 43521 [preauth]
+2026-12-28T19:27:48.508905+00:00 cf77afc85bc6 sshd[128]: Invalid user oracle from 127.0.0.77 port 50025
+2026-12-28T19:27:48.510450+00:00 cf77afc85bc6 sshd[128]: Connection closed by invalid user oracle 127.0.0.77 port 50025 [preauth]
+2026-12-28T19:27:48.648471+00:00 cf77afc85bc6 sshd[132]: Invalid user postgres from 127.0.0.77 port 53763
+2026-12-28T19:27:48.649713+00:00 cf77afc85bc6 sshd[132]: Connection closed by invalid user postgres 127.0.0.77 port 53763 [preauth]
+2026-12-28T19:27:48.786100+00:00 cf77afc85bc6 sshd[136]: Connection closed by authenticating user anna 127.0.0.77 port 38727 [preauth]
+2026-12-28T19:27:48.925930+00:00 cf77afc85bc6 sshd[140]: Connection closed by authenticating user backup 127.0.0.77 port 55067 [preauth]
+2026-12-28T19:27:49.065984+00:00 cf77afc85bc6 sshd[144]: Connection closed by authenticating user nikos 127.0.0.77 port 32829 [preauth]
+2026-12-28T19:27:49.206217+00:00 cf77afc85bc6 sshd[148]: Connection closed by authenticating user maria 127.0.0.77 port 49793 [preauth]
+2026-12-28T19:27:49.344702+00:00 cf77afc85bc6 sshd[152]: Invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 55211
+2026-12-28T19:27:49.346261+00:00 cf77afc85bc6 sshd[152]: Connection closed by invalid user root from 127.0.0.10 port 22 ssh2 127.0.0.88 port 55211 [preauth]
+2026-12-28T19:27:49.508717+00:00 cf77afc85bc6 sshd[156]: Invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 47279
+2026-12-28T19:27:49.510630+00:00 cf77afc85bc6 sshd[156]: Connection closed by invalid user root from 127.0.0.10 port 22 ssh2 127.0.0.88 port 47279 [preauth]
+2026-12-28T19:27:49.652498+00:00 cf77afc85bc6 sshd[160]: Invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 59995
+2026-12-28T19:27:49.654092+00:00 cf77afc85bc6 sshd[160]: Connection closed by invalid user root from 127.0.0.10 port 22 ssh2 127.0.0.88 port 59995 [preauth]
+2026-12-28T19:27:49.792724+00:00 cf77afc85bc6 sshd[164]: Invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 58575
+2026-12-28T19:27:49.794280+00:00 cf77afc85bc6 sshd[164]: Connection closed by invalid user root from 127.0.0.10 port 22 ssh2 127.0.0.88 port 58575 [preauth]
+2026-12-28T19:27:49.936575+00:00 cf77afc85bc6 sshd[168]: Invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 57651
+2026-12-28T19:27:49.937771+00:00 cf77afc85bc6 sshd[168]: Connection closed by invalid user root from 127.0.0.10 port 22 ssh2 127.0.0.88 port 57651 [preauth]
+2026-12-28T19:27:50.073549+00:00 cf77afc85bc6 sshd[172]: Connection closed by authenticating user anna 127.0.0.10 port 47945 [preauth]

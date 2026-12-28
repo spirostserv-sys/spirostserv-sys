@@ -1,0 +1,48 @@
+name: Labs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '41 5 2 * *'
+
+permissions:
+  contents: read
+
+# Actions are pinned to a commit, because a tag can be moved to other code.
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.14']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -W error -m unittest
+        working-directory: labs/01-ssh-login-attacks
+
+  # Records a new log from scratch and expects the same three attackers. The monthly run shows whether
+  # the detector still understands the log after updates of Ubuntu and OpenSSH.
+  fresh-log:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: labs/01-ssh-login-attacks
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: docker build -t ssh-lab lab
+      - run: mkdir fresh && docker run --rm --network none -v "$PWD/fresh:/out" ssh-lab
+      - name: Compare the findings with the recorded log
+        run: |
+          findings() { python3 detect.py "$1" | grep -E "^(HIGH|MEDIUM)|accounts:" || true; }
+          findings data/auth.log > expected.txt
+          findings fresh/auth.log | tee found.txt
+          diff expected.txt found.txt

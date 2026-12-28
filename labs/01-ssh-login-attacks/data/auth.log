@@ -1,0 +1,105 @@
+2026-12-28T19:27:45.436423+00:00 d33f0681780d sshd[67]: Server listening on 127.0.0.1 port 2222.
+2026-12-28T19:27:46.621795+00:00 d33f0681780d sshd[72]: Accepted password for anna from 127.0.0.10 port 47823 ssh2
+2026-12-28T19:27:46.623145+00:00 d33f0681780d sshd[72]: pam_unix(sshd:session): session opened for user anna(uid=1001) by anna(uid=0)
+2026-12-28T19:27:46.678388+00:00 d33f0681780d sshd[84]: Received disconnect from 127.0.0.10 port 47823:11: disconnected by user
+2026-12-28T19:27:46.678550+00:00 d33f0681780d sshd[84]: Disconnected from user anna 127.0.0.10 port 47823
+2026-12-28T19:27:46.678976+00:00 d33f0681780d sshd[72]: pam_unix(sshd:session): session closed for user anna
+2026-12-28T19:27:46.852197+00:00 d33f0681780d sshd[88]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.11  user=nikos
+2026-12-28T19:27:48.403704+00:00 d33f0681780d sshd[88]: Failed password for nikos from 127.0.0.11 port 33013 ssh2
+2026-12-28T19:27:52.214911+00:00 d33f0681780d sshd[88]: Failed password for nikos from 127.0.0.11 port 33013 ssh2
+2026-12-28T19:27:52.282627+00:00 d33f0681780d sshd[88]: Connection closed by authenticating user nikos 127.0.0.11 port 33013 [preauth]
+2026-12-28T19:27:52.282875+00:00 d33f0681780d sshd[88]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.11  user=nikos
+2026-12-28T19:27:52.469783+00:00 d33f0681780d sshd[94]: Accepted password for nikos from 127.0.0.11 port 38307 ssh2
+2026-12-28T19:27:52.471073+00:00 d33f0681780d sshd[94]: pam_unix(sshd:session): session opened for user nikos(uid=1002) by nikos(uid=0)
+2026-12-28T19:27:52.530605+00:00 d33f0681780d sshd[106]: Received disconnect from 127.0.0.11 port 38307:11: disconnected by user
+2026-12-28T19:27:52.530770+00:00 d33f0681780d sshd[106]: Disconnected from user nikos 127.0.0.11 port 38307
+2026-12-28T19:27:52.531178+00:00 d33f0681780d sshd[94]: pam_unix(sshd:session): session closed for user nikos
+2026-12-28T19:27:52.710677+00:00 d33f0681780d sshd[110]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.66  user=admin
+2026-12-28T19:27:54.754617+00:00 d33f0681780d sshd[110]: Failed password for admin from 127.0.0.66 port 33643 ssh2
+2026-12-28T19:27:55.513473+00:00 d33f0681780d sshd[110]: Connection closed by authenticating user admin 127.0.0.66 port 33643 [preauth]
+2026-12-28T19:27:55.683323+00:00 d33f0681780d sshd[115]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.66  user=admin
+2026-12-28T19:27:58.138806+00:00 d33f0681780d sshd[115]: Failed password for admin from 127.0.0.66 port 50229 ssh2
+2026-12-28T19:27:58.489152+00:00 d33f0681780d sshd[115]: Connection closed by authenticating user admin 127.0.0.66 port 50229 [preauth]
+2026-12-28T19:27:58.660361+00:00 d33f0681780d sshd[120]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.66  user=admin
+2026-12-28T19:28:00.528543+00:00 d33f0681780d sshd[120]: Failed password for admin from 127.0.0.66 port 56805 ssh2
+2026-12-28T19:28:01.464325+00:00 d33f0681780d sshd[120]: Connection closed by authenticating user admin 127.0.0.66 port 56805 [preauth]
+2026-12-28T19:28:01.640713+00:00 d33f0681780d sshd[125]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.66  user=admin
+2026-12-28T19:28:03.920412+00:00 d33f0681780d sshd[125]: Failed password for admin from 127.0.0.66 port 59855 ssh2
+2026-12-28T19:28:04.436913+00:00 d33f0681780d sshd[125]: Connection closed by authenticating user admin 127.0.0.66 port 59855 [preauth]
+2026-12-28T19:28:04.607667+00:00 d33f0681780d sshd[130]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.66  user=admin
+2026-12-28T19:28:06.631676+00:00 d33f0681780d sshd[130]: Failed password for admin from 127.0.0.66 port 40583 ssh2
+2026-12-28T19:28:07.412182+00:00 d33f0681780d sshd[130]: Connection closed by authenticating user admin 127.0.0.66 port 40583 [preauth]
+2026-12-28T19:28:07.583639+00:00 d33f0681780d sshd[135]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.66  user=admin
+2026-12-28T19:28:10.019113+00:00 d33f0681780d sshd[135]: Failed password for admin from 127.0.0.66 port 53987 ssh2
+2026-12-28T19:28:10.388594+00:00 d33f0681780d sshd[135]: Connection closed by authenticating user admin 127.0.0.66 port 53987 [preauth]
+2026-12-28T19:28:10.564317+00:00 d33f0681780d sshd[140]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.66  user=admin
+2026-12-28T19:28:12.412545+00:00 d33f0681780d sshd[140]: Failed password for admin from 127.0.0.66 port 47823 ssh2
+2026-12-28T19:28:13.364743+00:00 d33f0681780d sshd[140]: Connection closed by authenticating user admin 127.0.0.66 port 47823 [preauth]
+2026-12-28T19:28:13.531484+00:00 d33f0681780d sshd[145]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.66  user=admin
+2026-12-28T19:28:15.791250+00:00 d33f0681780d sshd[145]: Failed password for admin from 127.0.0.66 port 60469 ssh2
+2026-12-28T19:28:16.336666+00:00 d33f0681780d sshd[145]: Connection closed by authenticating user admin 127.0.0.66 port 60469 [preauth]
+2026-12-28T19:28:16.523091+00:00 d33f0681780d sshd[150]: Accepted password for admin from 127.0.0.66 port 52835 ssh2
+2026-12-28T19:28:16.524138+00:00 d33f0681780d sshd[150]: pam_unix(sshd:session): session opened for user admin(uid=1004) by admin(uid=0)
+2026-12-28T19:28:16.582409+00:00 d33f0681780d sshd[162]: Received disconnect from 127.0.0.66 port 52835:11: disconnected by user
+2026-12-28T19:28:16.582557+00:00 d33f0681780d sshd[162]: Disconnected from user admin 127.0.0.66 port 52835
+2026-12-28T19:28:16.582837+00:00 d33f0681780d sshd[150]: pam_unix(sshd:session): session closed for user admin
+2026-12-28T19:28:16.742344+00:00 d33f0681780d sshd[166]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.77  user=root
+2026-12-28T19:28:18.746412+00:00 d33f0681780d sshd[166]: Failed password for root from 127.0.0.77 port 56919 ssh2
+2026-12-28T19:28:19.073584+00:00 d33f0681780d sshd[166]: Connection closed by authenticating user root 127.0.0.77 port 56919 [preauth]
+2026-12-28T19:28:19.212514+00:00 d33f0681780d sshd[171]: Invalid user test from 127.0.0.77 port 43287
+2026-12-28T19:28:19.214840+00:00 d33f0681780d sshd[171]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-28T19:28:19.214890+00:00 d33f0681780d sshd[171]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.77 
+2026-12-28T19:28:21.298979+00:00 d33f0681780d sshd[171]: Failed password for invalid user test from 127.0.0.77 port 43287 ssh2
+2026-12-28T19:28:22.042163+00:00 d33f0681780d sshd[171]: Connection closed by invalid user test 127.0.0.77 port 43287 [preauth]
+2026-12-28T19:28:22.176544+00:00 d33f0681780d sshd[176]: Invalid user oracle from 127.0.0.77 port 48099
+2026-12-28T19:28:22.178759+00:00 d33f0681780d sshd[176]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-28T19:28:22.178786+00:00 d33f0681780d sshd[176]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.77 
+2026-12-28T19:28:24.007030+00:00 d33f0681780d sshd[176]: Failed password for invalid user oracle from 127.0.0.77 port 48099 ssh2
+2026-12-28T19:28:24.223424+00:00 d33f0681780d sshd[176]: Connection closed by invalid user oracle 127.0.0.77 port 48099 [preauth]
+2026-12-28T19:28:24.364943+00:00 d33f0681780d sshd[181]: Invalid user postgres from 127.0.0.77 port 36751
+2026-12-28T19:28:24.367526+00:00 d33f0681780d sshd[181]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-28T19:28:24.367553+00:00 d33f0681780d sshd[181]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.77 
+2026-12-28T19:28:26.803111+00:00 d33f0681780d sshd[181]: Failed password for invalid user postgres from 127.0.0.77 port 36751 ssh2
+2026-12-28T19:28:28.589762+00:00 d33f0681780d sshd[181]: Connection closed by invalid user postgres 127.0.0.77 port 36751 [preauth]
+2026-12-28T19:28:28.768225+00:00 d33f0681780d sshd[186]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.77  user=anna
+2026-12-28T19:28:30.752282+00:00 d33f0681780d sshd[186]: Failed password for anna from 127.0.0.77 port 48725 ssh2
+2026-12-28T19:28:32.012140+00:00 d33f0681780d sshd[186]: Connection closed by authenticating user anna 127.0.0.77 port 48725 [preauth]
+2026-12-28T19:28:32.178889+00:00 d33f0681780d sshd[191]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.77  user=backup
+2026-12-28T19:28:34.047267+00:00 d33f0681780d sshd[191]: Failed password for backup from 127.0.0.77 port 43101 ssh2
+2026-12-28T19:28:35.568074+00:00 d33f0681780d sshd[191]: Connection closed by authenticating user backup 127.0.0.77 port 43101 [preauth]
+2026-12-28T19:28:35.764898+00:00 d33f0681780d sshd[196]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.77  user=nikos
+2026-12-28T19:28:38.044763+00:00 d33f0681780d sshd[196]: Failed password for nikos from 127.0.0.77 port 36961 ssh2
+2026-12-28T19:28:38.464089+00:00 d33f0681780d sshd[196]: Connection closed by authenticating user nikos 127.0.0.77 port 36961 [preauth]
+2026-12-28T19:28:38.644753+00:00 d33f0681780d sshd[201]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.77  user=maria
+2026-12-28T19:28:41.336193+00:00 d33f0681780d sshd[201]: Failed password for maria from 127.0.0.77 port 44991 ssh2
+2026-12-28T19:28:41.760252+00:00 d33f0681780d sshd[201]: Connection closed by authenticating user maria 127.0.0.77 port 44991 [preauth]
+2026-12-28T19:28:41.900409+00:00 d33f0681780d sshd[206]: Invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 57855
+2026-12-28T19:28:41.902494+00:00 d33f0681780d sshd[206]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-28T19:28:41.902520+00:00 d33f0681780d sshd[206]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.88 
+2026-12-28T19:28:43.339351+00:00 d33f0681780d sshd[206]: Failed password for invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 57855 ssh2
+2026-12-28T19:28:44.022318+00:00 d33f0681780d sshd[206]: Connection closed by invalid user root from 127.0.0.10 port 22 ssh2 127.0.0.88 port 57855 [preauth]
+2026-12-28T19:28:44.168565+00:00 d33f0681780d sshd[211]: Invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 43699
+2026-12-28T19:28:44.171382+00:00 d33f0681780d sshd[211]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-28T19:28:44.171415+00:00 d33f0681780d sshd[211]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.88 
+2026-12-28T19:28:46.019692+00:00 d33f0681780d sshd[211]: Failed password for invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 43699 ssh2
+2026-12-28T19:28:46.290803+00:00 d33f0681780d sshd[211]: Connection closed by invalid user root from 127.0.0.10 port 22 ssh2 127.0.0.88 port 43699 [preauth]
+2026-12-28T19:28:46.424440+00:00 d33f0681780d sshd[216]: Invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 60319
+2026-12-28T19:28:46.426736+00:00 d33f0681780d sshd[216]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-28T19:28:46.426761+00:00 d33f0681780d sshd[216]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.88 
+2026-12-28T19:28:48.882352+00:00 d33f0681780d sshd[216]: Failed password for invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 60319 ssh2
+2026-12-28T19:28:50.665427+00:00 d33f0681780d sshd[216]: Connection closed by invalid user root from 127.0.0.10 port 22 ssh2 127.0.0.88 port 60319 [preauth]
+2026-12-28T19:28:50.800381+00:00 d33f0681780d sshd[221]: Invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 55577
+2026-12-28T19:28:50.802523+00:00 d33f0681780d sshd[221]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-28T19:28:50.802550+00:00 d33f0681780d sshd[221]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.88 
+2026-12-28T19:28:53.473921+00:00 d33f0681780d sshd[221]: Failed password for invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 55577 ssh2
+2026-12-28T19:28:55.041369+00:00 d33f0681780d sshd[221]: Connection closed by invalid user root from 127.0.0.10 port 22 ssh2 127.0.0.88 port 55577 [preauth]
+2026-12-28T19:28:55.172399+00:00 d33f0681780d sshd[226]: Invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 33245
+2026-12-28T19:28:55.174457+00:00 d33f0681780d sshd[226]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-28T19:28:55.174486+00:00 d33f0681780d sshd[226]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.88 
+2026-12-28T19:28:56.867085+00:00 d33f0681780d sshd[226]: Failed password for invalid user root from 127.0.0.10 port 22 ssh2 from 127.0.0.88 port 33245 ssh2
+2026-12-28T19:28:57.294105+00:00 d33f0681780d sshd[226]: Connection closed by invalid user root from 127.0.0.10 port 22 ssh2 127.0.0.88 port 33245 [preauth]
+2026-12-28T19:28:57.485935+00:00 d33f0681780d sshd[231]: Accepted password for anna from 127.0.0.10 port 44797 ssh2
+2026-12-28T19:28:57.487059+00:00 d33f0681780d sshd[231]: pam_unix(sshd:session): session opened for user anna(uid=1001) by anna(uid=0)
+2026-12-28T19:28:57.541783+00:00 d33f0681780d sshd[243]: Received disconnect from 127.0.0.10 port 44797:11: disconnected by user
+2026-12-28T19:28:57.541929+00:00 d33f0681780d sshd[243]: Disconnected from user anna 127.0.0.10 port 44797
+2026-12-28T19:28:57.542220+00:00 d33f0681780d sshd[231]: pam_unix(sshd:session): session closed for user anna
