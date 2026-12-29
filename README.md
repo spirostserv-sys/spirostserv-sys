@@ -11,18 +11,21 @@ It is a recording of a real attack on a closed test server. No technical knowled
 
 ## Projects
 
-**[Who is trying to get in?](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks)**
+### [Who is trying to get in?](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks)
+
 A Python program that finds password attacks in the log of a server and drafts the first steps of an
 incident report. The write-up shows
 [how an attacker can blame a colleague](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks#the-trap-in-the-log)
 and [what the program misses](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks#what-it-misses).
+
 *Python, detection, MITRE ATT&CK, incident response*
 
-**[NIS2 & ISO 27001 Readiness Checker](https://github.com/spirostserv-sys/demo-test)** ·
-[open the app](https://nis2-iso27001-readiness-checker.vercel.app/?lang=en)
-Shows a small company whether the EU's NIS2 rules are likely to apply to it, what is missing and what to
+### [NIS2 & ISO 27001 Readiness Checker](https://github.com/spirostserv-sys/demo-test)
+
+[Open the app](https://nis2-iso27001-readiness-checker.vercel.app/?lang=en). It shows a small company whether the EU's NIS2 rules are likely to apply to it, what is missing and what to
 fix first. Its [threat model](https://github.com/spirostserv-sys/demo-test/blob/main/docs/threat-model.md)
 explains how the app itself is protected.
+
 *Governance, risk and compliance, NIS2, ISO 27001, Greek Law 5160/2024*
 
 ## How the work is done
