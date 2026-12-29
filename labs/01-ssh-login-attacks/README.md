@@ -6,6 +6,9 @@ log, and tell a company what NIS2 expects from it next?
 **Answer.** Yes for fast attacks, including the login that finally worked. No for slow attacks and for
 attacks that come from many addresses. The numbers are below.
 
+**New to logs?** The [interactive version](https://spiros-cybersecurity.vercel.app/?lang=en) plays this
+attack step by step and needs no technical knowledge.
+
 ## Setup
 
 A container runs a real OpenSSH server and a real log service. It has no network, so the attack can

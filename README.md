@@ -1,25 +1,29 @@
 # Spiros · Cybersecurity portfolio
 
-Security has two sides: the rules a company has to follow, and the attacks it has to survive. This
-portfolio has projects from both.
+Someone tries to break into a server. Can you find out who?
+
+[![Five computers log in to a server. Two employees get in. Three unknown computers fail again and again, and one of them gets in.](site/preview.png)](https://spiros-cybersecurity.vercel.app/?lang=en)
+
+**[Watch the attack and find the attacker](https://spiros-cybersecurity.vercel.app/?lang=en)** ·
+[Στα ελληνικά](https://spiros-cybersecurity.vercel.app/?lang=el)
+
+It is a recording of a real attack on a closed test server. No technical knowledge needed.
 
 ## Projects
 
-| Project | What it does | Topics |
-| --- | --- | --- |
-| **[NIS2 & ISO 27001 Readiness Checker](https://github.com/spirostserv-sys/demo-test)** · [live app](https://nis2-iso27001-readiness-checker.vercel.app/?lang=en) | Shows a small company whether NIS2 is likely to apply to it, what is missing, and what to fix first. In English and Greek | Governance, risk and compliance, NIS2, ISO 27001, Greek Law 5160/2024 |
-| **[Who is trying to get in?](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks)** | Attacks an SSH server in a closed lab, finds the attack in its log, and drafts the first steps of a NIS2 incident report | Detection, Python, MITRE ATT&CK, incident response |
+**[Who is trying to get in?](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks)**
+A Python program that finds password attacks in the log of a server and drafts the first steps of an
+incident report. The write-up shows
+[how an attacker can blame a colleague](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks#the-trap-in-the-log)
+and [what the program misses](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks#what-it-misses).
+*Python, detection, MITRE ATT&CK, incident response*
 
-## What to look at first
-
-- **Five minutes:** open the [live app](https://nis2-iso27001-readiness-checker.vercel.app/?lang=en) and
-  choose *Load demo company*.
-- **Ten minutes:** read
-  [the trap in the log](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks#the-trap-in-the-log).
-  An attacker writes a colleague's address into the log to get them blocked.
-- **For the critical reader:** the
-  [threat model](https://github.com/spirostserv-sys/demo-test/blob/main/docs/threat-model.md) of the app and
-  [what the detector misses](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks#what-it-misses).
+**[NIS2 & ISO 27001 Readiness Checker](https://github.com/spirostserv-sys/demo-test)** ·
+[open the app](https://nis2-iso27001-readiness-checker.vercel.app/?lang=en)
+Shows a small company whether the EU's NIS2 rules are likely to apply to it, what is missing and what to
+fix first. Its [threat model](https://github.com/spirostserv-sys/demo-test/blob/main/docs/threat-model.md)
+explains how the app itself is protected.
+*Governance, risk and compliance, NIS2, ISO 27001, Greek Law 5160/2024*
 
 ## How the work is done
 
