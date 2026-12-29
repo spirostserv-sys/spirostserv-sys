@@ -1,0 +1,129 @@
+@import 'tailwindcss';
+
+/*
+ * One set of colour tokens, two themes. Dark is the default. The light values are also used for
+ * printing, so a PDF never comes out with a dark background.
+ */
+:root {
+  color-scheme: dark;
+  --page: #09090b;
+  --panel: #131316;
+  --raised: #1f1f23;
+  --line: #2a2a2f;
+  --line-strong: #52525b;
+  --ink: #f4f4f5;
+  --muted: #a1a1aa;
+  --critical: #e11d48;
+  --high: #f97316;
+  --moderate: #fcc934;
+  --strong: #10b981;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --page: #fafafa;
+  --panel: #ffffff;
+  --raised: #f4f4f5;
+  --line: #e4e4e7;
+  --line-strong: #a1a1aa;
+  --ink: #18181b;
+  --muted: #52525b;
+  --critical: #be123c;
+  --high: #ea580c;
+  --moderate: #d9a006;
+  --strong: #047857;
+}
+
+@media print {
+  :root,
+  :root[data-theme='light'] {
+    color-scheme: light;
+    --page: #ffffff;
+    --panel: #ffffff;
+    --raised: #f4f4f5;
+    --line: #d4d4d8;
+    --line-strong: #a1a1aa;
+    --ink: #18181b;
+    --muted: #52525b;
+    --critical: #be123c;
+    --high: #ea580c;
+    --moderate: #d9a006;
+    --strong: #047857;
+  }
+}
+
+@theme inline {
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-critical: var(--critical);
+  --color-high: var(--high);
+  --color-moderate: var(--moderate);
+  --color-strong: var(--strong);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--page);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+
+  /* <main> takes focus only so that screen readers follow a change of view. */
+  main:focus {
+    outline: none;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 12mm;
+  }
+
+  html {
+    font-size: 13px;
+  }
+
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  /* A heading and its introduction stay on the same page as what follows. */
+  h2,
+  h2 + p {
+    break-after: avoid;
+  }
+}

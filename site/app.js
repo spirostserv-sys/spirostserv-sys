@@ -130,6 +130,7 @@ function setLanguage(language) {
     button.setAttribute('aria-pressed', button.dataset.language === language)
   })
   $('#checker').href = `https://nis2-iso27001-readiness-checker.vercel.app/?lang=${language}`
+  $('#ai-checker').href = `https://eu-ai-act-readiness-checker.vercel.app/?lang=${language}`
   show()
   showAnswer()
 }

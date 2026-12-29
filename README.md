@@ -20,6 +20,16 @@ and [what the program misses](https://github.com/spirostserv-sys/spirostserv-sys
 
 *Python, detection, MITRE ATT&CK, incident response*
 
+### [EU AI Act & ISO/IEC 42001 Readiness Checker](https://github.com/spirostserv-sys/spirostserv-sys/tree/main/ai-act-checker)
+
+[Open the app](https://eu-ai-act-readiness-checker.vercel.app/?lang=en). Six questions show which rules of
+the EU's AI Act apply to an AI system, from when, and what to fix first. A simulator shows three attacks on
+an AI assistant that no firewall sees. The
+[legal basis](https://github.com/spirostserv-sys/spirostserv-sys/blob/main/ai-act-checker/docs/legal-basis.md)
+quotes the law behind every rule, with the dates that changed in July 2026.
+
+*AI governance, EU AI Act, ISO/IEC 42001, NIST AI RMF, prompt injection, data poisoning*
+
 ### [NIS2 & ISO 27001 Readiness Checker](https://github.com/spirostserv-sys/demo-test)
 
 [Open the app](https://nis2-iso27001-readiness-checker.vercel.app/?lang=en). It shows a small company whether the EU's NIS2 rules are likely to apply to it, what is missing and what to
