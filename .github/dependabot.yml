@@ -14,3 +14,8 @@ updates:
     groups:
       npm:
         patterns: ['*']
+        update-types: [minor, patch]
+    ignore:
+      # These types follow the Node.js version that the project runs on.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
