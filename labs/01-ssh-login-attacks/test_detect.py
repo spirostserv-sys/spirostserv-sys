@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 import detect
 import tuning
+from export import export
 from report import incident_draft
 
 HERE = Path(__file__).parent
@@ -150,6 +151,10 @@ class WriteUp(unittest.TestCase):
         code, out, _ = run(HERE / "data/auth.log", "--report", "2026-12-28T21:45+02:00")
         self.assertEqual(code, 0)
         self.assertEqual(out, (HERE / "data/incident-draft.md").read_text(encoding="utf-8"))
+
+    def test_the_web_page_shows_the_same_attack(self):
+        page = HERE.parent.parent / "site/data.js"
+        self.assertEqual(export(), page.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

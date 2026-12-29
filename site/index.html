@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Someone is trying to get in · Spiros</title>
+    <meta
+      name="description"
+      content="Watch a recorded password attack and find the attacker. A cybersecurity portfolio, in English and Greek."
+    />
+    <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <p>
+        <strong>Spiros</strong>
+        <span lang="en">Cybersecurity portfolio</span><span lang="el">Portfolio κυβερνοασφάλειας</span>
+      </p>
+      <div class="languages">
+        <button type="button" data-language="el">Ελληνικά</button>
+        <button type="button" data-language="en">English</button>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h1>
+          <span lang="en"><span>Someone is trying to get in.</span> <span>Can you spot them?</span></span>
+          <span lang="el"><span>Κάποιος προσπαθεί να μπει.</span> <span>Θα τον βρεις;</span></span>
+        </h1>
+        <p class="lead" lang="en">
+          Five computers log in to a company’s server. Two belong to employees. Nobody knows the other
+          three. This is the recording of a real attack on our own closed test server.
+        </p>
+        <p class="lead" lang="el">
+          Πέντε υπολογιστές συνδέονται στον server μιας εταιρείας. Οι δύο ανήκουν σε υπαλλήλους.
+          Τους άλλους τρεις δεν τους ξέρει κανείς. Είναι η καταγραφή μιας αληθινής επίθεσης σε δικό μας,
+          κλειστό server δοκιμών.
+        </p>
+
+        <div class="board">
+          <div class="lane" data-address="127.0.0.10">
+            <h2><span lang="en">Anna, employee</span><span lang="el">Άννα, υπάλληλος</span></h2>
+            <p class="count"></p>
+            <p class="badge"></p>
+            <div class="track"></div>
+          </div>
+          <div class="lane" data-address="127.0.0.11">
+            <h2><span lang="en">Nikos, employee</span><span lang="el">Νίκος, υπάλληλος</span></h2>
+            <p class="count"></p>
+            <p class="badge"></p>
+            <div class="track"></div>
+          </div>
+          <div class="lane" data-address="127.0.0.66">
+            <h2><span lang="en">Unknown 1</span><span lang="el">Άγνωστος 1</span></h2>
+            <p class="count"></p>
+            <p class="badge"></p>
+            <div class="track"></div>
+          </div>
+          <div class="lane" data-address="127.0.0.77">
+            <h2><span lang="en">Unknown 2</span><span lang="el">Άγνωστος 2</span></h2>
+            <p class="count"></p>
+            <p class="badge"></p>
+            <div class="track"></div>
+          </div>
+          <div class="lane" data-address="127.0.0.88">
+            <h2><span lang="en">Unknown 3</span><span lang="el">Άγνωστος 3</span></h2>
+            <p class="count"></p>
+            <p class="badge"></p>
+            <div class="track"></div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button type="button" id="play" class="primary">Start</button>
+          <label for="step">
+            <span class="hidden" lang="en">Attempt</span><span class="hidden" lang="el">Προσπάθεια</span>
+          </label>
+          <input type="range" id="step" min="0" max="27" value="0" />
+          <output id="position" for="step"></output>
+        </div>
+
+        <dl class="reading">
+          <div>
+            <dt><span lang="en">What it means</span><span lang="el">Τι έγινε</span></dt>
+            <dd id="meaning"></dd>
+          </div>
+          <div>
+            <dt>
+              <span lang="en">What the detection program says</span
+              ><span lang="el">Τι λέει το πρόγραμμα εντοπισμού</span>
+            </dt>
+            <dd id="program" role="status"></dd>
+          </div>
+          <div class="wide">
+            <dt>
+              <span lang="en">What the server wrote in its log</span
+              ><span lang="el">Τι έγραψε ο server στο αρχείο του</span>
+            </dt>
+            <dd id="line" class="log"></dd>
+          </div>
+        </dl>
+      </section>
+
+      <section>
+        <h2>
+          <span lang="en">Your turn: who did this?</span><span lang="el">Η σειρά σου: ποιος το έκανε;</span>
+        </h2>
+        <p lang="en">The server wrote this line. Which computer tried to log in?</p>
+        <p lang="el">Ο server έγραψε αυτή τη γραμμή. Ποιος υπολογιστής προσπάθησε να μπει;</p>
+        <p class="log" id="question"></p>
+        <div class="answers">
+          <button type="button" data-answer="127.0.0.10">
+            127.0.0.10 <span lang="en">Anna’s computer</span><span lang="el">ο υπολογιστής της Άννας</span>
+          </button>
+          <button type="button" data-answer="127.0.0.88">
+            127.0.0.88 <span lang="en">Unknown 3</span><span lang="el">ο Άγνωστος 3</span>
+          </button>
+        </div>
+        <p class="verdict" id="verdict" role="status"></p>
+
+        <div id="after" hidden>
+          <p lang="en">
+            Everything <mark class="chosen">marked like this</mark> is the user name. The attacker typed it, with
+            Anna’s address inside. Only the address <mark class="real">at the end</mark> comes from the server.
+            A careless program would block Anna, and the attacker would go on.
+          </p>
+          <p lang="el">
+            Ό,τι είναι <mark class="chosen">σημειωμένο έτσι</mark> είναι το όνομα χρήστη. Το έγραψε ο ίδιος ο
+            εισβολέας και έβαλε μέσα τη διεύθυνση της Άννας. Μόνο η διεύθυνση
+            <mark class="real">στο τέλος</mark> είναι του server. Ένα πρόχειρο πρόγραμμα θα μπλόκαρε την Άννα
+            και ο εισβολέας θα συνέχιζε.
+          </p>
+
+          <h3>
+            <span lang="en">Now try to fool the program yourself</span
+            ><span lang="el">Προσπάθησε τώρα να ξεγελάσεις εσύ το πρόγραμμα</span>
+          </h3>
+          <label for="name">
+            <span lang="en">You are the attacker, at 127.0.0.88. Type a user name:</span>
+            <span lang="el">Είσαι ο εισβολέας, στο 127.0.0.88. Γράψε ένα όνομα χρήστη:</span>
+          </label>
+          <input
+            type="text"
+            id="name"
+            maxlength="100"
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+          />
+          <p class="log" id="own"></p>
+          <dl class="blame">
+            <div>
+              <dt><span lang="en">A careless program blames</span><span lang="el">Ένα πρόχειρο πρόγραμμα κατηγορεί</span></dt>
+              <dd id="naive"></dd>
+            </div>
+            <div>
+              <dt><span lang="en">Our program blames</span><span lang="el">Το δικό μας πρόγραμμα κατηγορεί</span></dt>
+              <dd id="careful"></dd>
+            </div>
+          </dl>
+          <p class="small" lang="en">What you type stays on this page.</p>
+          <p class="small" lang="el">Ό,τι γράφεις μένει σε αυτή τη σελίδα.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>
+          <span lang="en">Unknown 1 got in. What does the company do now?</span
+          ><span lang="el">Ο Άγνωστος 1 μπήκε. Τι κάνει τώρα η εταιρεία;</span>
+        </h2>
+        <p lang="en">
+          It keeps a copy of the logs, locks the account and looks for what the attacker did. If the EU law
+          NIS2 applies to the company and the incident is significant, a clock starts when the company notices it:
+        </p>
+        <p lang="el">
+          Κρατά αντίγραφο των αρχείων, κλειδώνει τον λογαριασμό και ψάχνει τι έκανε ο εισβολέας. Αν ισχύει για
+          αυτήν ο ευρωπαϊκός νόμος NIS2 και το περιστατικό είναι σημαντικό, το ρολόι τρέχει από τη στιγμή που
+          το κατάλαβε:
+        </p>
+        <ol class="clock">
+          <li>
+            <strong><span lang="en">Within 24 hours</span><span lang="el">Μέσα σε 24 ώρες</span></strong>
+            <span lang="en">Early warning to the authorities: something happened, and it looks like an attack.</span>
+            <span lang="el">Έγκαιρη προειδοποίηση στις αρχές: κάτι έγινε και μοιάζει με επίθεση.</span>
+          </li>
+          <li>
+            <strong><span lang="en">Within 72 hours</span><span lang="el">Μέσα σε 72 ώρες</span></strong>
+            <span lang="en">Notification with a first assessment: how serious it is and what it affects.</span>
+            <span lang="el">Κοινοποίηση με μια πρώτη εκτίμηση: πόσο σοβαρό είναι και τι επηρεάζει.</span>
+          </li>
+          <li>
+            <strong><span lang="en">Up to a month later</span><span lang="el">Ως έναν μήνα μετά</span></strong>
+            <span lang="en">Final report: how it happened and what was done about it.</span>
+            <span lang="el">Τελική έκθεση: πώς έγινε και τι μέτρα πάρθηκαν.</span>
+          </li>
+        </ol>
+        <p lang="en">
+          Does NIS2 apply to a company, and is it ready? The other project of this portfolio answers that.
+        </p>
+        <p lang="el">
+          Ισχύει το NIS2 για μια εταιρεία, και είναι έτοιμη; Αυτό το απαντά το άλλο project του portfolio.
+        </p>
+        <p>
+          <a class="button" id="checker" href="https://nis2-iso27001-readiness-checker.vercel.app/">
+            <span lang="en">Open the NIS2 readiness checker</span
+            ><span lang="el">Άνοιξε τον έλεγχο ετοιμότητας NIS2</span>
+          </a>
+        </p>
+      </section>
+
+      <section>
+        <h2><span lang="en">For those who want to check it</span><span lang="el">Για όποιον θέλει να το ελέγξει</span></h2>
+        <ul class="links">
+          <li>
+            <a href="https://github.com/spirostserv-sys/spirostserv-sys/tree/main/labs/01-ssh-login-attacks">
+              <span lang="en">The write-up of this attack</span><span lang="el">Η ανάλυση αυτής της επίθεσης</span></a>
+            <span lang="en">explains the method and names the attacks that the program misses.</span>
+            <span lang="el">εξηγεί τη μέθοδο και γράφει ποιες επιθέσεις δεν πιάνει το πρόγραμμα (στα αγγλικά).</span>
+          </li>
+          <li>
+            <a href="https://github.com/spirostserv-sys/spirostserv-sys/blob/main/labs/01-ssh-login-attacks/detect.py">
+              <span lang="en">The detection program</span><span lang="el">Το πρόγραμμα εντοπισμού</span></a>
+            <span lang="en">is written in Python and has automated tests.</span>
+            <span lang="el">είναι γραμμένο σε Python και έχει αυτόματα tests.</span>
+          </li>
+          <li>
+            <a href="https://github.com/spirostserv-sys">
+              <span lang="en">All projects on GitHub</span><span lang="el">Όλα τα projects στο GitHub</span></a>
+          </li>
+        </ul>
+        <p class="small" lang="en">
+          This page and the lab were drafted with Claude Code, an AI coding tool. No security professional has
+          reviewed them.
+        </p>
+        <p class="small" lang="el">
+          Η σελίδα και το lab γράφτηκαν με το Claude Code, ένα εργαλείο AI για κώδικα. Δεν τα έχει ελέγξει
+          επαγγελματίας της ασφάλειας.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
